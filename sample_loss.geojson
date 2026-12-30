@@ -1,0 +1,11 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type":"Feature","properties":{"loss_id":"L-1","year":2024},
+     "geometry":{"type":"Point","coordinates":[-1.495200,6.705100]}},
+    {"type":"Feature","properties":{"loss_id":"L-2","year":2023},
+     "geometry":{"type":"Point","coordinates":[-1.488000,6.712000]}},
+    {"type":"Feature","properties":{"loss_id":"L-3","year":2025},
+     "geometry":{"type":"Point","coordinates":[-1.460000,6.690000]}}
+  ]
+}

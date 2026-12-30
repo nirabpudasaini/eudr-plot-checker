@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type":"Feature","properties":{"plot_id":"GH-001","commodity":"cocoa","declared_area_ha":1.2,"production_date":"2026-10-15"},
+     "geometry":{"type":"Polygon","coordinates":[[[-1.500000,6.700000],[-1.499000,6.700000],[-1.499000,6.701000],[-1.500000,6.701000],[-1.500000,6.700000]]]}},
+    {"type":"Feature","properties":{"plot_id":"GH-002","commodity":"cocoa","declared_area_ha":2.0,"production_date":"2026-10-20"},
+     "geometry":{"type":"Point","coordinates":[-1.495000,6.705000]}},
+    {"type":"Feature","properties":{"plot_id":"GH-003","commodity":"cocoa","declared_area_ha":6.5,"production_date":"2026-10-22"},
+     "geometry":{"type":"Point","coordinates":[-1.490000,6.710000]}},
+    {"type":"Feature","properties":{"plot_id":"GH-004","commodity":"cocoa","declared_area_ha":1.0,"production_date":"2026-10-25"},
+     "geometry":{"type":"Polygon","coordinates":[[[-1.480000,6.700000],[-1.479000,6.701000],[-1.479000,6.700000],[-1.480000,6.701000],[-1.480000,6.700000]]]}},
+    {"type":"Feature","properties":{"plot_id":"GH-005","commodity":"cocoa","declared_area_ha":1.2,"production_date":"2026-10-15"},
+     "geometry":{"type":"Polygon","coordinates":[[[-1.500000,6.700000],[-1.499000,6.700000],[-1.499000,6.701000],[-1.500000,6.701000],[-1.500000,6.700000]]]}},
+    {"type":"Feature","properties":{"plot_id":"GH-006","commodity":"cocoa","declared_area_ha":1.1,"production_date":"2026-11-01"},
+     "geometry":{"type":"Polygon","coordinates":[[[-1.470,6.700],[-1.469,6.700],[-1.469,6.701],[-1.470,6.701],[-1.470,6.700]]]}},
+    {"type":"Feature","properties":{"plot_id":"GH-007","commodity":"cocoa","declared_area_ha":1.2,"production_date":"2026-11-03"},
+     "geometry":{"type":"Polygon","coordinates":[[[-1.499500,6.700500],[-1.498500,6.700500],[-1.498500,6.701500],[-1.499500,6.701500],[-1.499500,6.700500]]]}},
+    {"type":"Feature","properties":{"plot_id":"GH-008","commodity":"cocoa","declared_area_ha":1.5,"production_date":"2026-11-05"},
+     "geometry":{"type":"Point","coordinates":[6.715000,-1.485000]}}
+  ]
+}
